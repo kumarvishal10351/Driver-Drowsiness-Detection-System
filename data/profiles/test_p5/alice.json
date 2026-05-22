@@ -1,0 +1,9 @@
+{
+  "driver_name": "alice",
+  "baseline_ear": 0.32,
+  "ear_threshold": 0.24,
+  "mar_threshold": 0.6,
+  "calibrated_at": "2026-05-22T18:30:38.412879",
+  "sample_count": 30,
+  "profile_version": "1"
+}
